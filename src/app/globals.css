@@ -3,17 +3,17 @@
 @import "tailwindcss";
 
 @theme {
-    --color-ink: #0a0a08;
-    --color-ink-2: #131310;
-    --color-ink-3: #1c1c19;
-    --color-paper: #f0ebe0;
-    --color-paper-dim: #b8b3a3;
-    --color-muted: #847f72;
-    --color-rule: #2a2a26;
-    --color-acid: #c7ff3d;
-    --color-acid-dim: #9ad21f;
-    --color-terra: #d2754d;
-    --color-rust: #b8552d;
+    --color-ink: #f5f0e3;
+    --color-ink-2: #ece6d4;
+    --color-ink-3: #ddd5bd;
+    --color-paper: #1a1815;
+    --color-paper-dim: #57534a;
+    --color-muted: #8a8576;
+    --color-rule: #cdc6b0;
+    --color-acid: #b8552d;
+    --color-acid-dim: #9a4422;
+    --color-terra: #2a4d8c;
+    --color-rust: #1f3a6b;
 
     --font-display: "Fraunces", "Times New Roman", serif;
     --font-mono: "JetBrains Mono", ui-monospace, monospace;
@@ -36,7 +36,7 @@ html, body {
 body::before {
     content: "";
     position: fixed; inset: 0;
-    background-image: radial-gradient(rgba(240, 235, 224, 0.035) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(26, 24, 21, 0.06) 1px, transparent 1px);
     background-size: 28px 28px;
     pointer-events: none; z-index: 0;
 }
